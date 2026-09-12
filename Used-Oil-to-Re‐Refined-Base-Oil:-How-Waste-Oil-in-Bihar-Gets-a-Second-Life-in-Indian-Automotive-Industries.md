@@ -68,7 +68,7 @@ Automotive businesses should consider working with an [Authorized Used Oil Recyc
 
 A structured approach helps automotive companies maintain better control over the waste generated through servicing and manufacturing operations.
 
-**### How BOWML Supports the Automotive Industry**
+**How BOWML Supports the Automotive Industry**
 
 Bharat Oil & Waste Management Ltd. (BOWML) provides integrated solutions for automotive businesses looking to manage used oil more responsibly.
 
