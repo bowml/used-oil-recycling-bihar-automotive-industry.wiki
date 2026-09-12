@@ -41,14 +41,6 @@ For an automotive facility, a planned used oil programme can provide environment
 
 Instead of treating every litre of used oil simply as waste, automotive businesses can look at it as a material with potential recovery value.
 
-### **Automotive Segment Wise Used Oil Sources**
-
-Different parts of the automotive sector generate used oil in different ways
-
-
-
-This makes a dedicated [Used Oil Collection and Recycling Services](https://www.bharatoil.com/blog-post/future-of-waste-management-used-oil-recycling-india) programme particularly valuable for businesses with recurring lubricant waste.
-
 ### **Automotive Hubs Where Used-Oil Recovery Matters**
 
 India's automotive industry is concentrated around several major manufacturing and service corridors.
